@@ -1,24 +1,126 @@
-# 💫 About Me:
-🌱 I’m currently learning<br>
+# Hi, I'm Chirag 👋
 
+## Python Automation Developer
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=the-chirag-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=the-chirag-dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=the-chirag-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build automation tools, custom Python scripts, Discord bots, and AI-powered solutions.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=the-chirag-dev&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=the-chirag-dev&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently learning modern web development and AI automation while building real-world projects.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=the-chirag-dev&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🚀 What I Do
+
+- 🤖 Python Automation
+- ⚡ Custom Python Scripts
+- 💬 Discord Bot Development
+- 🧠 AI Chatbots
+- 🔗 API Integration
+- 🌐 Frontend Development (HTML, CSS, JavaScript)
+
+---
+
+# 💻 Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+---
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+# 📂 Featured Projects
+
+## 🤖 Discord Moderation Bot
+
+A customizable Discord moderation bot with:
+
+- Auto Moderation
+- Welcome System
+- Logging
+- Commands
+- Role Management
+
+---
+
+## ⚡ Python Automation Toolkit
+
+Automation utilities including:
+
+- File Organizer
+- CSV Automation
+- Batch Renamer
+- PDF Utilities
+
+---
+
+## 🧠 AI Assistant
+
+AI-powered assistant using modern APIs.
+
+Features:
+
+- Chat
+- Automation
+- AI Responses
+- Custom Workflows
+
+---
+
+## 🌐 Portfolio Website
+
+Responsive personal portfolio built using:
+
+- HTML
+- CSS
+- JavaScript
+
+---
+
+# 📖 Currently Learning
+
+- Advanced Python
+- APIs
+- Discord.py
+- AI Automation
+- JavaScript
+- Full Stack Development
+
+---
+
+# 🎯 2026 Goals
+
+- Build professional automation tools
+- Complete AI projects
+- Launch freelance services
+- Contribute to open source
+- Build SaaS products
+
+---
+
+# 📈 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=the-chirag-dev&show_icons=true&theme=github_dark)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=the-chirag-dev&layout=compact&theme=github_dark)
+
+---
+
+# 🤝 Let's Connect
+
+GitHub
+
+https://github.com/the-chirag-dev
+
+---
+
+⭐ Building useful software one project at a time.
